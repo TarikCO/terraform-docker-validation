@@ -1,0 +1,41 @@
+# Terraform provider downloads
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+*.plan
+tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Sensitive variables
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Terraform local configuration
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local verification evidence
+evidence/

@@ -29,10 +29,6 @@ deployment problems to be detected automatically.
 - Git
 - Bash
 
-The Docker provider is configured for Windows Docker Desktop.
-For Linux or macOS, adjust the provider host to
-unix:///var/run/docker.sock, or the socket used by your Docker context.
-
 ## Environment Verification
 
 ```bash
